@@ -1,0 +1,161 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header-top-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-name {
+    font-size: 20px;
+    font-weight: 900;
+    color: #e94560;
+    letter-spacing: 1px;
+}
+
+.logo-name span {
+    color: #2874f0;
+}
+
+.logo-text small {
+    font-size: 8px;
+    color: #888;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.search-bar {
+    flex: 1;
+    display: flex;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    max-width: 600px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 14px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-bar button {
+    padding: 10px 16px;
+    background: #2874f0;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #e94560;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-nav {
+    background: #f8f8f8;
+    border-top: 1px solid #eee;
+}
+
+.nav-inner {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    padding: 0 20px;
+}
+
+.nav-cat {
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #444;
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+.nav-cat:hover {
+    color: #2874f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-top-inner {
+        flex-wrap: wrap;
+    }
+
+    .search-bar {
+        order: 3;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .nav-inner {
+        gap: 0;
+    }
+
+    .nav-cat {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+}

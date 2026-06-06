@@ -1,0 +1,188 @@
+/* ===== FIGMA STYLE — 3 CARD GRID ===== */
+.banner-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 8px;
+    margin: 12px 0;
+    height: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.banner-side {
+    height: 280px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.banner-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-main {
+    position: relative;
+    height: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.banner-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dots */
+.banner-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+}
+
+.bdot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ffffff70;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.bdot.active {
+    background: white;
+}
+
+/* Arrows */
+.barrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ffffff90;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s;
+}
+
+.barrow:hover {
+    background: white;
+}
+
+.barrow.left {
+    left: 8px;
+}
+
+.barrow.right {
+    right: 8px;
+}
+
+/* ===== FALLBACK SLIDER ===== */
+.banner-slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 12px 0;
+    height: 280px;
+}
+
+.slides {
+    display: flex;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    min-width: 100%;
+    height: 280px;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ffffff70;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: white;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ffffff90;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow.left {
+    left: 8px;
+}
+
+.arrow.right {
+    right: 8px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .banner-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .banner-side {
+        display: none;
+    }
+
+    .banner-main {
+        height: 200px;
+        border-radius: 8px;
+    }
+
+    .banner-slider {
+        height: 200px;
+    }
+
+    .slide {
+        height: 200px;
+    }
+}
