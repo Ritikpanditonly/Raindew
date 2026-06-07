@@ -98,9 +98,28 @@ npm install
 npm run dev
 ```
 
+
+
+## How to Run
+
+Open 3 terminals:
+
+Terminal 1 (Backend):
+cd backend
+npm run dev
+
+Terminal 2 (Frontend):
+cd frontend  
+npm run dev
+
+Terminal 3 (Admin):
+cd admin
+npm run dev
 Admin panel will run at: `http://localhost:5173`
 
 ---
+
+
 
 ## Project Folder Structure
 
